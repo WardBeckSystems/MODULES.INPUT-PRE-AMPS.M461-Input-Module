@@ -16,6 +16,8 @@ Ward-Beck Systems M461, 1974|7. Wiki page: [M461 on WBSps.ca](https://wardbecksy
 
 **On the WBSps forum (2006|39 - 2014|47):** [18 topics](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [1 listing](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 ## Specifications
 
 From the technical data sheet: [19xx - M461 - DOC - WBS sales 31.jpg](MANUALS/19xx%20-%20M461%20-%20DOC%20-%20WBS%20sales%2031.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
