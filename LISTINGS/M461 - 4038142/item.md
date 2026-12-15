@@ -23,8 +23,8 @@ high spec'ed 70's modules for this price are a no brainer to add to any rack.&nb
   
  &nbsp;
 
-![M461 - Input Module - 4038142 - 01.jpg](<M461 - Input Module - 4038142 - 01.jpg>)
-![M461 - Input Module - 4038142 - 02.jpg](<M461 - Input Module - 4038142 - 02.jpg>)
-![M461 - Input Module - 4038142 - 03.jpg](<M461 - Input Module - 4038142 - 03.jpg>)
-![M461 - Input Module - 4038142 - 04.jpg](<M461 - Input Module - 4038142 - 04.jpg>)
-![M461 - Input Module - 4038142 - 05.jpg](<M461 - Input Module - 4038142 - 05.jpg>)
+![M461 - Input Module - 4038142 - 01.jpg](<4038142 - 01.jpg>)
+![M461 - Input Module - 4038142 - 02.jpg](<4038142 - 02.jpg>)
+![M461 - Input Module - 4038142 - 03.jpg](<4038142 - 03.jpg>)
+![M461 - Input Module - 4038142 - 04.jpg](<4038142 - 04.jpg>)
+![M461 - Input Module - 4038142 - 05.jpg](<4038142 - 05.jpg>)
